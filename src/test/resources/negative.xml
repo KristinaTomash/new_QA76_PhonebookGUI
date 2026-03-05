@@ -1,0 +1,15 @@
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+
+<suite name="Negative" verbose="1">
+    <test name="HomePageTest">
+        <classes>
+            <class name="com.phonebook.tests.tests.LoginTests">
+                    <methods>
+                        <include name=".*Negative.*"/>
+                    </methods>
+            </class>
+            <class name="com.phonebook.tests.tests.CreateAccountTests"/>
+            <class name="com.phonebook.tests.tests.AddContactTests"/>
+        </classes>
+    </test>
+</suite>
